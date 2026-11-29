@@ -5,17 +5,22 @@ compiled into the binary must equal the tag name.
 
 ## Platform matrix
 
-| Asset | GOOS | GOARCH | Size | Notes |
-|---|---|---|---|---|
-| `kraken-agent-linux-amd64` | linux | amd64 | ~8,9 MB | x86-64, most common |
-| `kraken-agent-linux-arm64` | linux | arm64 | ~8,2 MB | aarch64, ARM servers/containers |
-| `kraken-agent-linux-386` | linux | 386 | ~8,6 MB | 32-bit x86, legacy hosts |
-| `kraken-agent-darwin-amd64` | darwin | amd64 | ~9,0 MB | macOS Intel |
-| `kraken-agent-darwin-arm64` | darwin | arm64 | ~8,3 MB | macOS Apple Silicon |
-| `kraken-agent-freebsd-amd64` | freebsd | amd64 | ~8,7 MB | FreeBSD x86-64 |
-| `kraken-agent-windows-amd64.exe` | windows | amd64 | ~9,1 MB | Windows x86-64 |
+Sizes are exact bytes of the published assets in the latest release, not
+estimates.
 
-ARMv7 (`linux/arm`) is not built.
+| Asset | GOOS | GOARCH | Bytes | Size | Notes |
+|---|---|---|---|---|---|
+| `kraken-agent-linux-amd64` | linux | amd64 | 2 923 172 | 2.9 MB | x86-64, most common |
+| `kraken-agent-linux-arm64` | linux | arm64 | 2 506 136 | 2.5 MB | aarch64, ARM servers/containers |
+| `kraken-agent-linux-386` | linux | 386 | 2 732 820 | 2.7 MB | 32-bit x86, legacy hosts |
+| `kraken-agent-darwin-amd64` | darwin | amd64 | 3 059 728 | 3.1 MB | macOS Intel |
+| `kraken-agent-darwin-arm64` | darwin | arm64 | 2 605 072 | 2.6 MB | macOS Apple Silicon |
+| `kraken-agent-freebsd-amd64` | freebsd | amd64 | 9 179 306 | 9.2 MB | FreeBSD x86-64, uncompressed |
+| `kraken-agent-windows-amd64.exe` | windows | amd64 | 2 953 728 | 3.0 MB | Windows x86-64 |
+
+Six of the seven are compressed with UPX (`--best --lzma`). FreeBSD is the
+exception: UPX rejects the FreeBSD ELF flavour of a Go binary, so that asset
+ships at its full size.
 
 ## Checksums
 
@@ -37,8 +42,8 @@ sha256sum -c kraken-agent-linux-amd64.sha256
 
 ```
 Version:    2.7.1
-Build Date: 2026-11-28T16:27:30Z
-Git Commit: 711ace6
+Build Date: 2026-11-29T06:05:49Z
+Git Commit: f3e512c
 Go Version: go1.27.4
 OS/Arch:    linux/amd64
 ```
