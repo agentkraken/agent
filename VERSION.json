@@ -1,0 +1,44 @@
+{
+  "version": "4.0.2",
+  "tag_name": "v4.0.2",
+  "release_date": "2026-12-11T03:05:00Z",
+  "git_commit": "9193f45c",
+  "body": "Refinements and bug fixes.",
+  "platforms": {
+    "linux/amd64": {
+      "file": "kraken-agent-linux-amd64",
+      "sha256": "5bcad83c18bec0223aa0f2b69122e0bfc0ff5a46c6aa32cce279c6ac08e4724a",
+      "size": 3846120
+    },
+    "linux/arm64": {
+      "file": "kraken-agent-linux-arm64",
+      "sha256": "55b7c1a09eb3f6ce27bb70fd7164313fffe614e9cc6dca5b5755a2bf50349868",
+      "size": 3471348
+    },
+    "linux/386": {
+      "file": "kraken-agent-linux-386",
+      "sha256": "ef94f82423a7f41b7e40ec78a6ea79b916931026810f5321dc61314fc5692e4b",
+      "size": 3661996
+    },
+    "windows/amd64": {
+      "file": "kraken-agent-windows-amd64.exe",
+      "sha256": "05781f06d27dffab963f586eb7e5029679d127d7402c7f05cab11d1ea8fd6a8e",
+      "size": 3943424
+    },
+    "darwin/amd64": {
+      "file": "kraken-agent-darwin-amd64",
+      "sha256": "97320d0c4c397bc5cdef6f3b4d1577bffcaf5594cffb635ee935e7333877bcbc",
+      "size": 4034576
+    },
+    "darwin/arm64": {
+      "file": "kraken-agent-darwin-arm64",
+      "sha256": "f8d67ff639d6d63d450fa2a3cae32a16191f98e441ec9f7ca678db9ddbcfc5f9",
+      "size": 3706896
+    },
+    "freebsd/amd64": {
+      "file": "kraken-agent-freebsd-amd64",
+      "sha256": "669b2b1c451659a26a4d46e1236b53ccbff287e0dbacc37c397b3e54239af038",
+      "size": 9306282
+    }
+  }
+}
