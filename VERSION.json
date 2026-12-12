@@ -1,44 +1,44 @@
 {
-  "version": "4.0.3",
-  "tag_name": "v4.0.3",
-  "release_date": "2026-12-11T03:40:22Z",
+  "version": "4.0.4",
+  "tag_name": "v4.0.4",
+  "release_date": "2026-12-12T06:38:58Z",
   "git_commit": "",
   "body": "Refinements and bug fixes.",
   "platforms": {
     "linux/amd64": {
       "file": "kraken-agent-linux-amd64",
-      "sha256": "277dfe5706d2d37afd38a7e26692eb2be30397523153d286267783fc4cc9568a",
-      "size": 3847024
+      "sha256": "13e35077bc4bb06ab340d118868526f888a0da768645d60590bf6d556e3fac86",
+      "size": 3462804
     },
     "linux/arm64": {
       "file": "kraken-agent-linux-arm64",
-      "sha256": "4b9a10486e92b8d8b31bf5be547cff507ea37bd4cf611d86f143e0c9ac20e645",
-      "size": 3472180
+      "sha256": "4cab79175b8e083b7895174eb647ffe360439b654e8ab9bab552080a3ee7b148",
+      "size": 3138952
     },
     "linux/386": {
       "file": "kraken-agent-linux-386",
-      "sha256": "7ebdb1fbf42bfa50b41864e77d9468167c03fa448a369a66d5e9cd234ea3d8ed",
-      "size": 3663084
+      "sha256": "20701e0d61bb76d7074d1fab8741090a7ec475df8a8e6985da7aaf31f26f150c",
+      "size": 3259136
     },
     "windows/amd64": {
       "file": "kraken-agent-windows-amd64.exe",
-      "sha256": "ec1c95405d483c03f7350a214c16e1c74b72dbd25acacfe55ad7948700426b27",
-      "size": 4099072
+      "sha256": "2fbb8f98234e72a1bd911679e809e1f91af94b9a254b0b43588ef49d5d6aff43",
+      "size": 3509248
     },
     "darwin/amd64": {
       "file": "kraken-agent-darwin-amd64",
-      "sha256": "99dd17ecc11bb3ff5fe0bb3111bd9fcf2ad7e070b5166a60cc7839f4bac692ef",
-      "size": 4034576
+      "sha256": "db6e53645c5515a31ef29babe3ae5c2cd7489b8d73676c65a98bd98c0ffd1776",
+      "size": 3637264
     },
     "darwin/arm64": {
       "file": "kraken-agent-darwin-arm64",
-      "sha256": "36eb3ac0714731f87e56806ee98caed20fd7bac6614653d1f3b7f94d521ad72a",
-      "size": 3706896
+      "sha256": "3bb82b3375f3701fd1184d066e4cea6af51e685228da5eed2a816ef1dabe2b40",
+      "size": 3346448
     },
     "freebsd/amd64": {
       "file": "kraken-agent-freebsd-amd64",
-      "sha256": "e20467b21ef3d4415441eb8b7032cefc71fae85bf1ef4b4330e159a4b6364678",
-      "size": 9310378
+      "sha256": "5319423a7cfe7f2a4e7d72c4eaae48a788feddac10f77e4341473428913d0699",
+      "size": 8487106
     }
   }
 }
