@@ -1,6 +1,6 @@
 # Agent Panel
 
-Latest: [v2.7.1](https://github.com/agentkraken/agent/releases/tag/v2.7.1)
+Latest: [v4.0.4](https://github.com/agentkraken/agent/releases/latest)
 
 A lightweight remote terminal and file management agent. Runs as a background
 daemon, keeps an outbound connection to your panel, and lets you open terminals,
