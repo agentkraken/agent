@@ -1,44 +1,44 @@
 {
-  "version": "4.0.5",
-  "tag_name": "v4.0.5",
-  "release_date": "2026-12-17T06:11:39Z",
+  "version": "4.0.6",
+  "tag_name": "v4.0.6",
+  "release_date": "2026-12-19T12:57:42Z",
   "git_commit": "",
   "body": "Refinements and bug fixes.",
   "platforms": {
     "linux/amd64": {
       "file": "kraken-agent-linux-amd64",
-      "sha256": "f4bcebc39f12693064741cfeb596bb68ce1513ab79f9a2879fc88b4f4b2ffbe6",
-      "size": 3464316
+      "sha256": "1ab128c85099ed8058275b45c9f0f8f10cfc33183035adbe0ee90a8ca0f1d406",
+      "size": 3464628
     },
     "linux/arm64": {
       "file": "kraken-agent-linux-arm64",
-      "sha256": "b52abadcd9ae2f4ad566500845873aa2c66d2171aacdd745e3d37d26570abe43",
-      "size": 3140080
+      "sha256": "7a60cfd8f37dea8e99518238c778694e27939ec8658e85dede1dc29d6926361c",
+      "size": 3140400
     },
     "linux/386": {
       "file": "kraken-agent-linux-386",
-      "sha256": "0e1d0903f1c83dba9b1d74359723883675b34824c3b77142284319717ee6da5f",
-      "size": 3260204
+      "sha256": "99cb2a31ba3d09b94f4223babc18442d5ba52b6d67331214049e6faec5c138f8",
+      "size": 3260844
     },
     "windows/amd64": {
       "file": "kraken-agent-windows-amd64.exe",
-      "sha256": "796a29bde986d2ad38baa7eb21e921bbd7e6e5be762b5b14f04d0ac36585656d",
-      "size": 3509248
+      "sha256": "7b9e6bf2702b93effd055ecbb6a53774699bda06e23ee5ebf96797362d4ba9fa",
+      "size": 3509760
     },
     "darwin/amd64": {
       "file": "kraken-agent-darwin-amd64",
-      "sha256": "c253e95b56b5f40b11883eb582031869243ca455360b93347f38352326c812b0",
-      "size": 3498000
+      "sha256": "99a5e88e8891ace0dd75dedc8003207c2df4059b9e2f8fcf2fa1e046bec53ad9",
+      "size": 3502096
     },
     "darwin/arm64": {
       "file": "kraken-agent-darwin-arm64",
-      "sha256": "aa75bcd971dcba1dd7f64724190230cf9be91f1466217c46bda31cd12f8b5144",
+      "sha256": "cc83449a59078b67bf8e28369981dd97b69ed0beadf8aa065c4a9bfa558b1ddf",
       "size": 3350544
     },
     "freebsd/amd64": {
       "file": "kraken-agent-freebsd-amd64",
-      "sha256": "6bc60cadb8e8cb9a90b8146ef9062271972fdf4f99d547696295108c04221084",
-      "size": 8491202
+      "sha256": "1a173f2f63d53bf2e449000019de52266a604ed8e387568ef7f42be09746d2d1",
+      "size": 8495298
     }
   }
 }
