@@ -1,43 +1,43 @@
 {
-  "version": "4.0.19",
-  "tag_name": "v4.0.19",
-  "release_date": "2027-01-02T13:37:26Z",
-  "git_commit": "5e5cc1e2",
+  "version": "4.0.20",
+  "tag_name": "v4.0.20",
+  "release_date": "2027-01-02T14:04:58Z",
+  "git_commit": "57dfae52",
   "body": "Refinements and bug fixes.",
   "platforms": {
     "linux/amd64": {
       "file": "kraken-agent-linux-amd64",
-      "sha256": "68426fd3630a7567a346733b52572193cd60dd7c3b0cb91bdcfbe641bd953857",
-      "size": 3177516
+      "sha256": "0b1da0d5a1fc80128ea2d6b88b5e2223ef0b9b0356cc5adcb8b69b90b80d09e0",
+      "size": 3177508
     },
     "linux/arm64": {
       "file": "kraken-agent-linux-arm64",
-      "sha256": "734c9c23a5af3161ffaea796b10a53fbc08c0c47d0ff43d235d1978a3b96bbf5",
+      "sha256": "a82ced70f9b833e5570514ec82ae01db4ced82e2496a970af345555e1256e745",
       "size": 2883488
     },
     "linux/386": {
       "file": "kraken-agent-linux-386",
-      "sha256": "2dd09f4df4bab744d4a5e9314bf7bd7a1216c77f720979753afd996fe0ea19a0",
+      "sha256": "e45571e195860428a6b2a94a8c352347c955d70a809bcfaf7d54d19c212a7e5f",
       "size": 2970476
     },
     "windows/amd64": {
       "file": "kraken-agent-windows-amd64.exe",
-      "sha256": "cbadd8e7b7f68166fcf516bcaff214138fe219195ce3d08b793d899942413120",
+      "sha256": "925a723c230857173de4ed8765907c3d1b5a294baf27ef5317fe2cc89b565edc",
       "size": 3217920
     },
     "darwin/amd64": {
       "file": "kraken-agent-darwin-amd64",
-      "sha256": "937900098d3a1da33df27e2e53044fea8febdd0149c78e8859511c0f9e977bd8",
+      "sha256": "e8cf5ab042056070b9baad90a6c5853085436e24ff8a4be640eb74c4aac4291d",
       "size": 3215376
     },
     "darwin/arm64": {
       "file": "kraken-agent-darwin-arm64",
-      "sha256": "c9e9a1161695e27d7948b72d4c043bf33ea5265376ddd01b8b6815945db5de93",
+      "sha256": "f1d30b2f5d3115d1ceeb981279e68aac68f60685618c844b48416ae3ce8b9572",
       "size": 3096592
     },
     "freebsd/amd64": {
       "file": "kraken-agent-freebsd-amd64",
-      "sha256": "9fa1a7b934da13c105c49d14291c18339d99c0e6f535c5c821e56dde91f1b3b2",
+      "sha256": "9fce000ab5ab7749f975417bfbfaf9b98210b8de94db529b4ad90ad8bdc6e3e9",
       "size": 8515778
     }
   }
