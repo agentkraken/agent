@@ -2,7 +2,7 @@
   "version": "4.0.17",
   "tag_name": "v4.0.17",
   "release_date": "2027-01-02T11:02:05Z",
-  "git_commit": "",
+  "git_commit": "9ced23ef",
   "body": "Refinements and bug fixes.",
   "platforms": {
     "linux/amd64": {
