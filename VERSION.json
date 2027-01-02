@@ -1,43 +1,43 @@
 {
-  "version": "4.0.17",
-  "tag_name": "v4.0.17",
-  "release_date": "2027-01-02T11:02:05Z",
-  "git_commit": "9ced23ef",
+  "version": "4.0.18",
+  "tag_name": "v4.0.18",
+  "release_date": "2027-01-02T12:25:53Z",
+  "git_commit": "2804cf72",
   "body": "Refinements and bug fixes.",
   "platforms": {
     "linux/amd64": {
       "file": "kraken-agent-linux-amd64",
-      "sha256": "d0f0dee1aaacd1836b696a269e597f8dabbe9ef6afa732165664eab8a28a8a56",
-      "size": 3177636
+      "sha256": "10d5bb56c5e094276f0296f14db640838f73389bbf40340db0033adb6fcd7dcc",
+      "size": 3177280
     },
     "linux/arm64": {
       "file": "kraken-agent-linux-arm64",
-      "sha256": "c2992f821edb6f1d7483ee69d260162df7535be0be21c606bbfd743dff912855",
-      "size": 2883536
+      "sha256": "2107a9a530974142d70a3dcb5c5efc9539bcb29edb2134f892d0d1748d0bc28c",
+      "size": 2883032
     },
     "linux/386": {
       "file": "kraken-agent-linux-386",
-      "sha256": "fdd09ee878c32947f088a1789a029c5c4175983ce92e9a22b071b95e3809f548",
-      "size": 2970656
+      "sha256": "58654e55bc807ef7c8936e9fac7556c9c34e26988d3396e30a67f5cc8ea3e30b",
+      "size": 2970312
     },
     "windows/amd64": {
       "file": "kraken-agent-windows-amd64.exe",
-      "sha256": "a1a7322551f48346aeb093a5284c28182c4ef01915c45a797c58dcdc30d4b278",
+      "sha256": "299e098d1a4960b556182b06fdc1bb47426ad30e5472ee30606e23507ec6f29d",
       "size": 3217920
     },
     "darwin/amd64": {
       "file": "kraken-agent-darwin-amd64",
-      "sha256": "5db872fb1acecbf64b1527a7bb802691c3bd830858f04f729a51f5edc4ffa9f4",
+      "sha256": "5eb1ebf0180099646a88ae02c3d1b59238964c225029ceab48103bd6a3ad80fc",
       "size": 3215376
     },
     "darwin/arm64": {
       "file": "kraken-agent-darwin-arm64",
-      "sha256": "2e8f46cea6e1ece2539a6c2356c70e480c475ef51902c0baca2cfb34ae9fb71c",
+      "sha256": "a7f9826cc6cc9bbd9674a7538b342a670b6945e7031db4bfb4f369fe0b7f38b2",
       "size": 3096592
     },
     "freebsd/amd64": {
       "file": "kraken-agent-freebsd-amd64",
-      "sha256": "cef721f4a90120de5b4a89a3726174a27635dbec6b308595a10ad78e7bc3ddb4",
+      "sha256": "1a54d283529ad1646c5efbc98db3e7ad0b0ee9167a6aceb29c8c42e6e9f3010d",
       "size": 8515778
     }
   }
